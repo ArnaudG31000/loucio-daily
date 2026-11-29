@@ -1,1 +1,1 @@
-2026-11-28T15:50Z — maintenance routine : matin 28/11 publié OK, soir 27/11 OK, stock rédigé jusqu'au 30/11 (évangile Mt 4,18-22 appel d'André + récit nuit), liturgie 30/11 déjà en place via fetch quotidien. RAS.
+2026-11-29T15:55Z — maintenance routine : matin 29/11 (1er dim. Avent) publié OK, soir 28/11 OK, stock rédigé jusqu'au 1/12 (évangile Lc 10,21-24 tout-petits + réponse sauge), liturgie 1/12 récupérée via workflow_dispatch. RAS.
