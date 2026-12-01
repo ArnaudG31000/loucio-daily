@@ -1,0 +1,41 @@
+{
+  "format": "reponse",
+  "theme": "sauge",
+  "caption": "« Je consomme énormément de contenu chrétien : podcasts, vidéos, comptes comme le vôtre. Je suis inspiré dix minutes, puis rien ne change dans ma vie. À quoi ça sert, au fond ? » : question reçue cette semaine.\n\nSwipe pour lire la réponse de Loucio →\n\nPose ta question en commentaire, Loucio répond en vidéo aux plus fortes 🎙️ Lien en bio.\n\n#contenu #pratique #conversion #foi #catholique",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "« Je consomme énormément de contenu chrétien : podcasts, vidéos, comptes comme le vôtre. Je suis inspiré dix minutes, puis rien ne change dans ma vie. À quoi ça sert, au fond ? »",
+      "sub": "Question reçue cette semaine.",
+      "size": 50
+    },
+    {
+      "type": "body",
+      "text": "Son téléphone est un petit séminaire : trois podcasts par semaine, des comptes spi par dizaines, des homélies en voiture. Chaque contenu lui fait du bien sur le moment, une bouffée d'élan. Puis la journée reprend, identique. Au bout de deux ans de ce régime, le constat le trouble : nourri en continu, transformé nulle part."
+    },
+    {
+      "type": "quote",
+      "eyebrow": "la réponse de loucio · 1/3",
+      "text": "« Ta question est courageuse, et la parabole d'aujourd'hui y répond sans détour : les deux bâtisseurs ont entendu la même parole. L'écoute ne les distingue pas, la pratique oui. L'inspiration sans pratique, c'est du sable : ça ressemble à une maison, ça donne même la sensation d'habiter quelque part, jusqu'à la première tempête. »"
+    },
+    {
+      "type": "quote",
+      "eyebrow": "la réponse de loucio · 2/3",
+      "text": "« Le piège est subtil : l'émotion de l'inspiration ressemble tellement à la conversion qu'elle peut la remplacer. On ressent quelque chose, donc on croit avoir avancé. Consommer du contenu chrétien peut devenir un substitut discret à la vie chrétienne, comme regarder des recettes sans jamais cuisiner. Tu n'as pas un problème de nourriture : tu as un problème de digestion. »"
+    },
+    {
+      "type": "quote",
+      "eyebrow": "la réponse de loucio · 3/3",
+      "text": "« Alors adopte la règle du un pour un : pour chaque contenu écouté, un acte concret tiré de lui, posé avant d'en consommer un autre. Un pardon, un coup de fil, dix minutes de silence, un service. Oui, tu écouteras dix fois moins. Mais mieux vaut une parole pratiquée par semaine que soixante-dix écoutées : c'est la parole pratiquée qui devient du roc. »"
+    },
+    {
+      "type": "punch",
+      "text": "L'inspiration sans pratique, c'est du sable. Ça ressemble à une maison jusqu'à la première tempête."
+    },
+    {
+      "type": "cta",
+      "text": "Pose ta question en commentaire",
+      "sub": "Loucio répond en vidéo aux questions les plus fortes. En privé, il répond à toutes. Lien en bio."
+    }
+  ]
+}
