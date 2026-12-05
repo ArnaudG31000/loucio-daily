@@ -1,1 +1,1 @@
-2026-12-04T15:55Z — maintenance routine : matin 4/12 publié OK, soir 3/12 OK, stock rédigé jusqu'au 6/12 (évangile Mc 1,1-8 préparez le chemin, 2e dim. Avent + récit nuit), liturgie 6/12 récupérée via workflow_dispatch (gh api). RAS.
+2026-12-05T15:55Z — maintenance routine : matin 5/12 publié OK, soir 4/12 OK, stock rédigé jusqu'au 7/12 (évangile Lc 5,17-26 paralysé et porteurs + réponse sauge), liturgie 7/12 récupérée via workflow_dispatch (gh api). RAS.
