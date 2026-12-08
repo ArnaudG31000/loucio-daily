@@ -1,1 +1,1 @@
-2026-12-07T15:39Z — maintenance routine : matin 7/12 publié OK, soir 6/12 OK, stock rédigé jusqu'au 9/12 (évangile Mt 11,28-30 venez à moi vous qui peinez + soir réponse sauge épuisement), liturgie 9/12 récupérée via workflow_dispatch (gh api). RAS.
+2026-12-08T15:36Z — maintenance routine : matin 8/12 publié OK, soir 7/12 OK, stock rédigé jusqu'au 10/12 (évangile Mt 11,11-15 le plus petit dans le Royaume + soir récit nuit Louise), liturgie 10/12 déjà présente via cron quotidien. RAS.
