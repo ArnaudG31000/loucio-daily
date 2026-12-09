@@ -1,0 +1,41 @@
+{
+  "format": "reponse",
+  "theme": "sauge",
+  "caption": "« J'ai toujours une bonne raison de ne pas m'y remettre : la messe m'ennuie, les cathos me semblent coincés, les scandales me dégoûtent. Mais une amie m'a dit : tu critiques beaucoup pour quelqu'un qui dit que ça ne l'intéresse pas. Ça m'a piquée. Elle a raison ? » : question reçue cette semaine.\n\nSwipe pour lire la réponse de Loucio →\n\nPose ta question en commentaire, Loucio répond en vidéo aux plus fortes 🎙️ Lien en bio.\n\n#questions #retour #foi #avent #catholique",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "« J'ai toujours une bonne raison de ne pas m'y remettre : la messe m'ennuie, les cathos me semblent coincés, les scandales me dégoûtent. Mais une amie m'a dit : tu critiques beaucoup pour quelqu'un qui dit que ça ne l'intéresse pas. Ça m'a piquée. Elle a raison ? »",
+      "sub": "Question reçue cette semaine.",
+      "size": 50
+    },
+    {
+      "type": "body",
+      "text": "Élevée catho, éloignée depuis la fac, elle dit ne plus y croire. Pourtant elle lit les débats, suit des comptes chrétiens pour les commenter, et chaque conversation sur Dieu finit par la happer. Son dossier d'objections est solide et tenu à jour. C'est bien ce qui a frappé son amie : on n'entretient pas si soigneusement un dossier contre quelqu'un qui nous indiffère."
+    },
+    {
+      "type": "quote",
+      "eyebrow": "la réponse de loucio · 1/3",
+      "text": "« Ton amie a mis le doigt sur ce que Jésus décrit dans l'évangile d'aujourd'hui. Jean le Baptiste jeûne : on le dit possédé. Jésus mange et boit : on le dit ivrogne. Trop austère, trop festif, trop coincé, trop scandaleux. Quand les objections se contredisent entre elles, c'est le signe qu'elles ne sont pas la vraie raison. L'objection change, le refus reste. »"
+    },
+    {
+      "type": "quote",
+      "eyebrow": "la réponse de loucio · 2/3",
+      "text": "« Comprends-moi bien : tes griefs ne sont pas faux. Des messes ennuyeuses, des chrétiens décevants, des scandales réels, tout cela existe, et ta colère sur ce dernier point est même juste. Mais pose-toi la question de ton amie autrement : pourquoi ça te travaille encore ? On ne reste pas en procès avec quelqu'un qu'on a vraiment quitté. Ton dossier d'objections, c'est peut-être la forme que prend ta foi quand elle ne sait plus comment revenir. »"
+    },
+    {
+      "type": "quote",
+      "eyebrow": "la réponse de loucio · 3/3",
+      "text": "« Alors tente l'expérience inverse : au lieu d'instruire le procès, regarde ce que la sagesse de Dieu fait, car c'est à ses actes qu'elle est reconnue juste, dit Jésus. Pas les cathos d'Internet : un évangile par jour, dix minutes, pendant l'Avent, directement à la source. Tu gardes ton esprit critique, il est précieux. Mais pointe-le enfin sur la seule question qui compte : pas eux. Lui. »"
+    },
+    {
+      "type": "punch",
+      "text": "On ne reste pas en procès avec quelqu'un qu'on a vraiment quitté. L'objection change, le refus reste. La question demeure."
+    },
+    {
+      "type": "cta",
+      "text": "Pose ta question en commentaire",
+      "sub": "Loucio répond en vidéo aux questions les plus fortes. En privé, il répond à toutes. Lien en bio."
+    }
+  ]
+}
