@@ -1,1 +1,1 @@
-2026-12-10T15:37Z — maintenance routine : matin 10/12 publié OK, soir 9/12 OK, stock rédigé jusqu'au 12/12 (évangile Mt 17,10-13 Élie déjà venu + soir récit nuit Clément et Rosa), liturgie 12/12 déjà présente via cron quotidien. RAS.
+2026-12-11T15:36Z — maintenance routine : matin 11/12 publié OK, soir 10/12 OK, stock rédigé jusqu'au 13/12 (dimanche Gaudete, évangile Jn 1 je ne suis pas le Christ + soir réponse sauge pilier de famille à bout), liturgie 13/12 déjà présente via cron quotidien. RAS.
