@@ -1,1 +1,1 @@
-2026-12-12T15:36Z — maintenance routine : matin 12/12 publié OK, soir 11/12 OK, stock rédigé jusqu'au 14/12 (évangile Mt 21,23-27 nous ne savons pas + soir récit nuit Romain l'agnostique), liturgie 14/12 déjà présente via cron quotidien. RAS.
+2026-12-13T15:36Z — maintenance routine : matin 13/12 (Gaudete) publié OK, soir 12/12 OK, stock rédigé jusqu'au 15/12 (évangile Mt 21,28-32 les deux fils + soir réponse sauge passé chargé seconde zone), liturgie 15/12 déjà présente via cron quotidien. RAS.
