@@ -1,1 +1,1 @@
-2026-12-13T15:36Z — maintenance routine : matin 13/12 (Gaudete) publié OK, soir 12/12 OK, stock rédigé jusqu'au 15/12 (évangile Mt 21,28-32 les deux fils + soir réponse sauge passé chargé seconde zone), liturgie 15/12 déjà présente via cron quotidien. RAS.
+2026-12-14T15:36Z — maintenance routine : matin 14/12 publié OK, soir 13/12 OK, stock rédigé jusqu'au 16/12 (évangile Lc 7,18b-23 le doute de Jean en prison + soir récit nuit Margaux la catéchiste), liturgie 16/12 déjà présente via cron quotidien. RAS.

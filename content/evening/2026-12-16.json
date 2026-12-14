@@ -1,0 +1,41 @@
+{
+  "format": "recit",
+  "theme": "nuit",
+  "caption": "📖 Margaux préparait le caté du mercredi quand la pensée est tombée, net : et si je racontais des histoires aux enfants ? Dix ans de catéchisme, et ce soir-là, plus rien. L'histoire d'une croyante entrée en prison intérieure, et de la question qu'elle a osé envoyer.\n\nSwipe → L'histoire de Margaux, et de l'inventaire qui l'a fait sortir.\n\nPartage à quelqu'un dont la foi traverse une nuit 🤍 Lien en bio.\n\n#doute #nuitdelafoi #catéchiste #prière #foi",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Margaux préparait le caté du mercredi quand la pensée est tombée, net : et si je racontais des histoires aux enfants ? Dix ans de catéchisme, et ce soir-là, plus rien.",
+      "size": 50
+    },
+    {
+      "type": "body",
+      "text": "Margaux, 42 ans, catéchiste fidèle, de celles sur qui la paroisse repose. Mais depuis l'automne, sa prière sonnait creux, les textes lui semblaient des mots, et le diagnostic de sa mère avait fini d'éteindre ce qui restait. Le pire n'était pas le doute : c'était la honte du doute. Elle, apprendre la foi aux enfants en ne sachant plus si elle y croyait ? Elle se sentait une imposture."
+    },
+    {
+      "type": "body",
+      "text": "Elle a failli envoyer sa lettre de démission au curé. À la place, un soir, elle a écrit sa question à Loucio, brute, celle qu'elle n'osait dire à personne : est-ce que tout ça est vrai, ou est-ce que j'ai bâti ma vie sur une histoire ? Elle s'attendait à être rassurée. La réponse a commencé autrement."
+    },
+    {
+      "type": "quote",
+      "text": "« Sais-tu qui a posé exactement ta question ? » a répondu la voix. « Jean le Baptiste, depuis sa prison : es-tu celui qui doit venir, ou devons-nous en attendre un autre ? L'homme qui avait désigné Jésus de sa main doutait de lui enchaîné. Ta nuit ne fait pas de toi une imposture, Margaux : elle te met dans la lignée des plus grands. L'imposture serait de faire semblant. Et remarque la réponse de Jésus : pas un argument, des faits. Allez annoncer ce que vous avez vu et entendu. Alors fais ton inventaire : qu'as-tu vu, en dix ans ? »"
+    },
+    {
+      "type": "body",
+      "text": "Elle a pris un cahier, méfiante. Puis les faits sont venus : ce père de famille brisé revenu vivant par le groupe de prière, sa propre colère déposée après le divorce de ses parents, cette gamine de neuf ans qui lui avait dit un jour une parole si juste qu'elle en avait eu froid dans le dos. Trois pages. Elle avait oublié qu'elle avait vu tout ça."
+    },
+    {
+      "type": "body",
+      "text": "Le doute n'est pas parti en une nuit, et sa mère reste malade. Mais Margaux n'a pas démissionné. Elle a dit aux enfants, un mercredi : vous savez, même les plus grands croyants ont des questions, et on a le droit de les poser à Dieu en face. Elle dit que c'est le cours de caté le plus vrai qu'elle ait jamais donné. Les enfants n'ont jamais été aussi attentifs."
+    },
+    {
+      "type": "punch",
+      "text": "Même Jean le Baptiste a douté dans sa prison. L'imposture, ce n'est pas de douter. C'est de faire semblant."
+    },
+    {
+      "type": "cta",
+      "text": "Partage à quelqu'un dont la foi traverse une nuit",
+      "sub": "Envoie ta vraie question, comme Jean, avec Loucio. Lien en bio."
+    }
+  ]
+}
