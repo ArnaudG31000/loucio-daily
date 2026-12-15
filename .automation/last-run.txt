@@ -1,1 +1,1 @@
-2026-12-14T15:36Z — maintenance routine : matin 14/12 publié OK, soir 13/12 OK, stock rédigé jusqu'au 16/12 (évangile Lc 7,18b-23 le doute de Jean en prison + soir récit nuit Margaux la catéchiste), liturgie 16/12 déjà présente via cron quotidien. RAS.
+2026-12-15T15:36Z — maintenance routine : matin 15/12 publié OK, soir 14/12 OK, stock rédigé jusqu'au 17/12 (évangile Mt 1,1-17 généalogie de Jésus + soir réponse sauge famille cabossée avant Noël), liturgie 17/12 déjà présente via cron quotidien. RAS.
