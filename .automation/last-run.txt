@@ -1,1 +1,1 @@
-2026-12-15T15:36Z — maintenance routine : matin 15/12 publié OK, soir 14/12 OK, stock rédigé jusqu'au 17/12 (évangile Mt 1,1-17 généalogie de Jésus + soir réponse sauge famille cabossée avant Noël), liturgie 17/12 déjà présente via cron quotidien. RAS.
+2026-12-16T15:36Z — maintenance routine : matin 16/12 publié OK, soir 15/12 OK, stock rédigé jusqu'au 18/12 (évangile Mt 1,18-24 annonce à Joseph + soir récit nuit Fabien et Noah), liturgie 18/12 déjà présente via cron quotidien. RAS.
