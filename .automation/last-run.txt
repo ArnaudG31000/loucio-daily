@@ -1,1 +1,1 @@
-2026-12-17T15:38Z — maintenance routine : matin 17/12 publié OK, soir 16/12 OK, stock rédigé jusqu'au 19/12 (évangile Lc 1,5-25 annonce à Zacharie + soir réponse sauge prières sans réponse), liturgie 19/12 récupérée via workflow_dispatch (gh api). RAS.
+2026-12-18T15:37Z — maintenance routine : matin 18/12 publié OK, soir 17/12 OK, stock rédigé jusqu'au 20/12 (4e dim Avent, Lc 1,26-38 Annonciation angle question de Marie + soir récit nuit Timothée vocation), liturgie 20/12 récupérée via workflow_dispatch (gh api). RAS.
