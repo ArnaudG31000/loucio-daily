@@ -1,1 +1,1 @@
-2026-12-19T15:37Z — maintenance routine : matin 19/12 publié OK, soir 18/12 OK, stock rédigé jusqu'au 21/12 (évangile Lc 1,39-45 Visitation + soir réponse sauge Noël en solitude), liturgie 21/12 récupérée via workflow_dispatch (gh api). RAS.
+2026-12-20T15:37Z — maintenance routine : matin 20/12 (4e dim Avent) publié OK, soir 19/12 OK, stock rédigé jusqu'au 22/12 (évangile Lc 1,46-56 Magnificat + soir récit nuit Gilles le comptable des merveilles), liturgie 22/12 récupérée via workflow_dispatch (gh api). RAS.
