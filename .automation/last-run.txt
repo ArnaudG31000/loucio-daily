@@ -1,1 +1,1 @@
-2026-12-27T15:37Z — maintenance routine : matin 27/12 (Sainte Famille) publié OK, soir 26/12 OK (incident de la veille entièrement résorbé), stock rédigé jusqu'au 29/12 (évangile Lc 2,22-35 Syméon angle attente + soir réponse sauge vie en salle d'attente), liturgie 29/12 récupérée via workflow_dispatch (gh api). RAS.
+2026-12-28T15:37Z — maintenance routine : matin 28/12 publié OK, soir 27/12 OK, stock rédigé jusqu'au 30/12 (évangile Lc 2,36-40 Anne la prophétesse + soir récit nuit Geneviève la dame du mardi), liturgie 30/12 récupérée via workflow_dispatch (gh api). RAS.

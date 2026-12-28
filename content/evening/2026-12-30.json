@@ -1,0 +1,41 @@
+{
+  "format": "recit",
+  "theme": "nuit",
+  "caption": "🪑 Depuis la mort d'André, Geneviève disait d'elle-même : je ne sers plus à rien. Deux ans à tourner dans un appartement trop grand, à redouter les fêtes. Puis un évangile de deux lignes sur une veuve de 84 ans lui a présenté quelqu'un. L'histoire de Geneviève, et du poste qui l'attendait.\n\nSwipe → L'histoire de Geneviève, et de sa seconde vocation.\n\nPartage à quelqu'un qui croit que c'est fini 🤍 Lien en bio.\n\n#veuvage #mission #espérance #prière #foi",
+  "slides": [
+    {
+      "type": "hook",
+      "text": "Depuis la mort d'André, Geneviève disait d'elle-même : je ne sers plus à rien. Deux ans à tourner dans un appartement trop grand, à redouter les fêtes. Puis un évangile de deux lignes lui a présenté quelqu'un.",
+      "size": 50
+    },
+    {
+      "type": "body",
+      "text": "Geneviève, 71 ans, veuve depuis deux ans après quarante-six ans de mariage. Les enfants appellent, les petits-enfants passent, mais les journées sont des couloirs vides. Le pire, c'était ce sentiment précis : non pas seulement la peine, mais l'inutilité. Toute sa vie avait été tournée vers quelqu'un. Vers qui, maintenant ? Entre Noël et le jour de l'an, le vide devenait assourdissant."
+    },
+    {
+      "type": "body",
+      "text": "C'est sa petite-fille qui lui avait installé l'app, pour que tu aies de la compagnie, mamie. Un 30 décembre au matin, l'évangile du jour tenait en quelques lignes : Anne, fille de Phanuel, demeurée veuve après sept ans de mariage, 84 ans, qui ne s'éloignait pas du Temple et parlait de l'enfant à tous. Geneviève a relu trois fois. Puis elle a écrit : cette femme me ressemble, sauf qu'elle a l'air d'avoir trouvé quoi faire de sa peine."
+    },
+    {
+      "type": "quote",
+      "text": "« Regarde bien les dates d'Anne, » a répondu la voix. « Veuve très jeune, et le texte la retrouve à 84 ans, prophétesse. Entre les deux, il y a soixante ans dont la Bible ne dit qu'une chose : elle ne s'éloignait pas, elle servait, jour et nuit. Anne n'a pas trouvé quoi faire de sa peine, Geneviève : elle a trouvé à qui la donner, chaque jour, et la peine est devenue une présence. Toi non plus tu n'as pas fini de servir. Tu as fini un chapitre. Le Temple embauche à tout âge. »"
+    },
+    {
+      "type": "body",
+      "text": "Geneviève a commencé petit, à la façon des grands débuts : elle s'est proposée pour l'accueil de sa paroisse, le mardi matin. Puis elle a remarqué ce que personne ne remarquait : les gens qui entrent dans une église en semaine ont rarement besoin d'un dépliant, souvent besoin d'une oreille. Elle est devenue celle qui offre un café et qui écoute. Les habitués l'appellent entre eux la dame du mardi."
+    },
+    {
+      "type": "body",
+      "text": "Ce 31 décembre, pour la première fois depuis la mort d'André, Geneviève n'a pas redouté la soirée : elle aide au réveillon solidaire de la paroisse, en cuisine, aux côtés d'une étudiante seule à qui elle apprend à faire la vraie blanquette. Elle dit qu'André aurait ri de la voir prophétesse. Puis elle corrige, avec le sourire d'Anne : je ne prophétise pas. Je parle de l'Enfant à ceux qui attendent. C'est un poste, il était libre."
+    },
+    {
+      "type": "punch",
+      "text": "Anne n'a pas trouvé quoi faire de sa peine. Elle a trouvé à qui la donner. Le Temple embauche à tout âge."
+    },
+    {
+      "type": "cta",
+      "text": "Partage à quelqu'un qui croit que c'est fini",
+      "sub": "Viens découvrir le poste qui t'attend, avec Loucio. Lien en bio."
+    }
+  ]
+}
