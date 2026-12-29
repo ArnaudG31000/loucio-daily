@@ -1,1 +1,1 @@
-2026-12-28T15:37Z — maintenance routine : matin 28/12 publié OK, soir 27/12 OK, stock rédigé jusqu'au 30/12 (évangile Lc 2,36-40 Anne la prophétesse + soir récit nuit Geneviève la dame du mardi), liturgie 30/12 récupérée via workflow_dispatch (gh api). RAS.
+2026-12-29T15:36Z — maintenance routine : matin 29/12 publié OK, soir 28/12 OK, stock rédigé jusqu'au 31/12 (évangile Jn 1,1-18 Prologue grâce après grâce + soir réponse sauge année ratée), liturgie 31/12 déjà présente via cron quotidien. RAS.
